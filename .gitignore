@@ -1,0 +1,7 @@
+# Dados e Resultados
+data/
+results/
+__pycache__/
+*.ipynb_checkpoints
+.env
+.venv/

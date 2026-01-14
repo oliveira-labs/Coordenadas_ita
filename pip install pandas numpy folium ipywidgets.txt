@@ -1,0 +1,7 @@
+2. Abra o notebook no Jupyter/Colab
+3. Siga as instruções em cada célula
+
+## Exemplos de uso
+- Identificação de possíveis duplicidades georreferenciadas
+- Análises de proximidade para validação de dados
+- Visualização de clusters espaciais
